@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi , I'm Sowmiyavalli!
 
-<!--
-**sowmiyavalli92-ui/sowmiyavalli92-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 About Me
+- 🎓 Student
+- 💻 Interested in Software Development
+- 🚀 Passionate about learning new technologies
+- ✨ Building my coding skills
+
+## 🛠️ Skills
+- Python
+- Java
+- HTML
+- CSS
+
+## 🎯 Goals
+- Learn new programming languages
+- Build creative projects
+- Improve my coding skills
+- Become a Software Developer
+
+## 🔗 Connect With Me
+- LinkedIn: Add your LinkedIn URL here
+https://www.linkedin.com/in/sowmiya-valli-b-b1ab87339/
+## 🙏 Thank You for Visiting!
